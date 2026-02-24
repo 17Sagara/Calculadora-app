@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Permite usar tildes, ñ, etc -->
+    <meta charset="UTF-8">
+
+    <!-- Hace responsive la página -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título de la pestaña -->
+    <title>Calculadora Interactiva</title>
+
+    <!-- Conectamos el CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Contenedor principal -->
+    <div class="calculadora">
+
+        <!-- Pantalla donde se muestra el resultado -->
+        <input type="text" id="pantalla" readonly>
+
+        <!-- Contenedor de botones -->
+        <div class="botones">
+
+            <!-- Botones numéricos -->
+            <button onclick="agregarNumero(7)">7</button>
+            <button onclick="agregarNumero(8)">8</button>
+            <button onclick="agregarNumero(9)">9</button>
+
+            <!-- Botón división -->
+            <button onclick="seleccionarOperacion('/')">÷</button>
+
+            <button onclick="agregarNumero(4)">4</button>
+            <button onclick="agregarNumero(5)">5</button>
+            <button onclick="agregarNumero(6)">6</button>
+
+            <!-- Botón multiplicación -->
+            <button onclick="seleccionarOperacion('*')">×</button>
+
+            <button onclick="agregarNumero(1)">1</button>
+            <button onclick="agregarNumero(2)">2</button>
+            <button onclick="agregarNumero(3)">3</button>
+
+            <!-- Botón resta -->
+            <button onclick="seleccionarOperacion('-')">−</button>
+
+            <button onclick="agregarNumero(0)">0</button>
+
+            <!-- Botón limpiar -->
+            <button onclick="limpiarPantalla()">C</button>
+
+            <!-- Botón igual -->
+            <button onclick="calcularResultado()">=</button>
+
+            <!-- Botón suma -->
+            <button onclick="seleccionarOperacion('+')">+</button>
+
+        </div>
+
+    </div>
+
+    <!-- Conectamos el JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+/* Centramos todo el contenido en la pantalla */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Caja principal de la calculadora */
+.calculadora{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+}
+
+/* Pantalla donde se muestra el resultado */
+#pantalla{
+    width: 100%;
+    height: 50px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    text-align: right;
+    padding: 10px;
+}
+
+/* Contenedor de botones en forma de grilla */
+.botones{
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 10px;
+}
+
+/* Estilo general de botones */
+button{
+    height: 50px;
+    font-size: 18px;
+    cursor: pointer;
+}
